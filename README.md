@@ -40,7 +40,7 @@ Sends payloads and confirms real bugs. Not a pattern matcher.
 | Logic | Race conditions, CSRF, CORS, open redirect, path traversal, HPP, file upload |
 | Advanced | GraphQL + authz, cache deception, cache poisoning, host header, XXE, deserialization |
 
-### Passive scanner — 46 checks
+### Passive scanner — 47 checks
 
 Analyzes traffic without sending anything. Catches security headers, cleartext passwords, sensitive URLs, session tokens in URLs, ViewState issues, input reflection, Referer leaks, and more.
 

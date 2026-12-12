@@ -29,7 +29,7 @@ that gives you on a test.
 - HTTP/1.1, HTTP/2, HTTP/3 (QUIC) and WebSocket through one proxy, plus
   WebTransport session capture
 - TLS fingerprint passthrough, so a target that inspects the ClientHello sees
-  your browser's TLS profile and not a proxy's
+  your browser's TLS profile rather than a proxy's
 - Chrome automation over CDP, and Marionette for Firefox, when a test needs a
   real JS environment
 - Site map, request and response inspection, live tampering, match-and-replace

@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share an idea or concept for Hugin. This is less formal than a feature request — just spark a conversation.
+        Rough ideas are fine here. Describe the hunt where something got in your way.
 
   - type: textarea
     id: idea

@@ -1,24 +1,22 @@
 # Security Policy
 
-## Reporting Vulnerabilities
+## Reporting a vulnerability
 
-If you find a security vulnerability in Hugin, **do not open a public issue**.
-
-Instead, report it responsibly:
+Do not open a public issue. Report it privately instead:
 
 1. **Email:** security@hugin.nu
 2. **Subject:** `[SECURITY] Brief description`
 3. **Include:** version, platform, steps to reproduce, impact assessment
 
-We will acknowledge within 48 hours and aim to patch critical issues within 7 days.
+We acknowledge within 48 hours and aim to patch critical issues within 7 days.
 
 ## Scope
 
 - Hugin desktop application (all platforms)
 - hugin.nu website and API
-- License/payment infrastructure
+- License and payment infrastructure
 
-## Out of Scope
+## Out of scope
 
 - Vulnerabilities in targets you are testing with Hugin
 - Social engineering attacks
@@ -26,4 +24,5 @@ We will acknowledge within 48 hours and aim to patch critical issues within 7 da
 
 ## Recognition
 
-We credit researchers who report valid vulnerabilities (unless you prefer to remain anonymous).
+We credit researchers who report a valid vulnerability unless you ask to stay
+anonymous.

@@ -5,7 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug. Please fill out the form below so we can investigate.
+        Reproduce on the latest release before filing. The exact version and the
+        steps are what make a bug fixable.
 
   - type: input
     id: version

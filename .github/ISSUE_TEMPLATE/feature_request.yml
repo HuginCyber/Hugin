@@ -5,7 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Have an idea for Hugin? We'd love to hear it.
+        Describe the workflow that is missing or painful. A concrete hunt beats
+        a feature name.
 
   - type: dropdown
     id: area
@@ -48,7 +49,7 @@ body:
     attributes:
       label: Proposed Solution
       description: How would you like this to work?
-      placeholder: "It would be great if..."
+      placeholder: "How should it work?"
     validations:
       required: true
 

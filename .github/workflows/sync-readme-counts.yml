@@ -39,10 +39,10 @@ jobs:
           done
           echo "Active: $ACTIVE  Passive: $PASSIVE  MCP: $MCP  OOB: $OOB"
 
-          sed -i -E "s/### Active scanner — [0-9]+ checks/### Active scanner — $ACTIVE checks/" README.md
-          sed -i -E "s/### Passive scanner — [0-9]+ checks/### Passive scanner — $PASSIVE checks/" README.md
-          sed -i -E "s/### AI agent — [0-9]+ MCP tools/### AI agent — $MCP MCP tools/" README.md
-          sed -i -E "s/Full [0-9]+-tool MCP surface/Full $MCP-tool MCP surface/" README.md
+          sed -i -E "s/### Active scanner [(][0-9]+ checks[)]/### Active scanner ($ACTIVE checks)/" README.md
+          sed -i -E "s/### Passive scanner [(][0-9]+ checks[)]/### Passive scanner ($PASSIVE checks)/" README.md
+          sed -i -E "s/### AI agent [(][0-9]+ MCP tools[)]/### AI agent ($MCP MCP tools)/" README.md
+          sed -i -E "s/full [0-9]+-tool MCP surface/full $MCP-tool MCP surface/" README.md
 
       # Keep metrics.json as a last-known-good snapshot rather than the source,
       # so anyone reading the repo sees the real numbers too.

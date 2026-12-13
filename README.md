@@ -190,8 +190,8 @@ All binaries are Ed25519 signed. Verify at
 
 Hugin sends no telemetry and no crash reports, and your traffic never leaves
 the machine. Accounts are anonymous IDs with no email, no password and no
-recovery, so keep the ID safe. Card payments go through Stripe, crypto through BTCPay Server
-(Bitcoin and Monero), with no KYC.
+recovery, so keep the ID safe. Card payments go through Stripe, crypto through
+BTCPay Server (Bitcoin and Monero), with no KYC.
 
 ## This repository
 

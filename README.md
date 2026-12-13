@@ -142,7 +142,7 @@ in-band Scanner, Intruder, Repeater, Sequencer and Decoder, with no account and
 no time limit.
 
 Paid, client work needs a Pro licence. Pro is 10 EUR per month, prepaid, and
-also covers the offensive and advanced tools:
+includes the offensive and advanced tools:
 
 - Race conditions (single-packet and last-byte sync)
 - Broken access control audit: IDOR, cross-tenant reads, JWT escalation, mass
@@ -153,7 +153,8 @@ also covers the offensive and advanced tools:
 - The full 176-tool MCP surface
 
 Pro time is prepaid, so nothing renews by itself. When it runs out, your data
-stays and Community keeps working. [hugin.nu/pricing](https://hugin.nu/pricing) has the exact line.
+stays and Community keeps working. The exact line is on
+[hugin.nu/pricing](https://hugin.nu/pricing).
 
 ## How Hugin compares
 
@@ -188,8 +189,8 @@ All binaries are Ed25519 signed. Verify at
 ## Privacy
 
 Hugin sends no telemetry and no crash reports, and your traffic never leaves
-the machine. Accounts are anonymous IDs with no email, no password and no recovery, so keep
-the ID safe. Card payments go through Stripe, crypto through BTCPay Server
+the machine. Accounts are anonymous IDs with no email, no password and no
+recovery, so keep the ID safe. Card payments go through Stripe, crypto through BTCPay Server
 (Bitcoin and Monero), with no KYC.
 
 ## This repository

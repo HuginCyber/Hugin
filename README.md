@@ -19,7 +19,7 @@ vulnerabilities, and replays or fuzzes anything you captured. It runs from one
 Rust binary on your machine; there is no account to create and no cloud
 service in the path.
 
-The codebase is about 1.7 million lines of Rust across 40 crates. Here is what
+The codebase is about 1.9 million lines of Rust across 40 crates. Here is what
 that gives you on a test.
 
 ## Tools
@@ -66,8 +66,8 @@ runs in the same process, so it reaches everything the app reaches.
 
 ### Intruder
 
-Payload generators (21), processors (32), grep matching and rate control, with
-sniper, battering ram, pitchfork and cluster bomb attacks.
+Payload generators, processors, grep matching and rate control, with sniper,
+battering ram, pitchfork and cluster bomb attacks.
 
 ### Repeater
 
@@ -117,7 +117,8 @@ inspection, Frida instrumentation and network monitoring.
 
 ### Decoder, Sequencer, Comparer
 
-- **Decoder**: URL, Base64, HTML, hex, JWT and protobuf transforms
+- **Decoder**: URL, Base64, HTML, hex, JWT and gzip transforms, plus a hex
+  view for binary bodies
 - **Sequencer**: entropy and randomness analysis of a session token
 - **Comparer**: diffs two responses byte for byte or side by side
 
@@ -175,11 +176,11 @@ verified you, so there is nothing to upload. Claim it at
 
 ## Download
 
-| Platform | Architecture |
-|----------|-------------|
-| macOS | Apple Silicon (aarch64), Intel (x86_64) |
-| Linux | x86_64, aarch64 |
-| Windows | x86_64 |
+| Platform | Builds |
+|----------|--------|
+| macOS | Desktop app and CLI, Apple Silicon (aarch64) and Intel (x86_64) |
+| Linux | Desktop (.deb) and CLI, x86_64 |
+| Windows | CLI, x86_64 |
 
 All binaries are Ed25519 signed. Verify at
 [hugin.nu/verify](https://hugin.nu/verify).

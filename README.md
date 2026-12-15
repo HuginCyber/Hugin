@@ -57,7 +57,7 @@ Reads traffic without sending anything and flags missing security headers,
 cleartext passwords, session tokens and other secrets in URLs, reflected input,
 Referer leaks and ViewState problems.
 
-### AI agent (176 MCP tools)
+### AI agent (177 MCP tools)
 
 Connect opencode, Codex, Cursor or any MCP-compatible client and give the agent
 Hugin's tools: capture and flow analysis, scanner control, findings triage, OOB
@@ -150,7 +150,7 @@ includes the offensive and advanced tools:
 - HTTP request smuggling: CL.TE, TE.CL, H2 downgrade, SmuggleHarvester
 - Synaps modules and Lua extensions
 - Encrypted real-time collaboration and multi-project workspaces
-- The full 176-tool MCP surface
+- The full 177-tool MCP surface
 
 Pro time is prepaid, so nothing renews by itself. When it runs out, your data
 stays and Community keeps working. The exact line is on
